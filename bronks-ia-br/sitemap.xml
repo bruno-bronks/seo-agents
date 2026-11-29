@@ -656,4 +656,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- Adicionado em 2026-11-29 — Ciclo #54 -->
+  <url>
+    <loc>https://bronks.ia.br/blog/roi-ia-generativa-como-calcular/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
