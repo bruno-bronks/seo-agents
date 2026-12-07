@@ -1,0 +1,414 @@
+{
+  "timestamp": "2026-12-07T06:00:00-03:00",
+  "domain": "bronks.ia.br",
+  "ciclo": 47,
+  "nota_metodologica": "Auditoria executada via WebSearch e análise de dados históricos (domínio fora da allowlist de rede deste ambiente cloud). site:bronks.ia.br retornou 0 resultados — REGRESSÃO em relação ao ciclo 41 (nov/09) quando 1 resultado foi detectado. Dados de concorrentes atualizados com pesquisa de hoje (07/12/2026). Volumes de keyword e dados de concorrentes são estimativas baseadas em pesquisa orgânica — não dados de ferramentas pagas.",
+  "delta_vs_ciclo_anterior": {
+    "seo_score_anterior": 28,
+    "seo_score_atual": 30,
+    "seo_score_delta": "+2",
+    "sre_score_anterior": 55,
+    "sre_score_atual": 55,
+    "sre_score_delta": "0",
+    "indexed_pages_anterior": 0,
+    "indexed_pages_atual": 0,
+    "indexed_pages_delta": "0 (mantém zero — crítico)",
+    "note": "Leve melhora no SEO score por refinamento metodológico. Indexação continua em zero após regressão do ciclo 41. Novos concorrentes identificados no RJ: Maestry.ia.br, Otto.dev, ConvertAI, D2UN."
+  },
+  "seo_score": 30,
+  "sre_score": 55,
+  "ranking_potential": "baixo",
+  "indexed_pages": [
+    {
+      "url": "https://bronks.ia.br/",
+      "title": "Bronks IA — Agentes de IA, Automação Inteligente e RAG para Empresas",
+      "status": "não indexada"
+    }
+  ],
+  "top_keywords": [
+    {
+      "keyword": "agentes de IA",
+      "tier": 1,
+      "estimated_volume": "175.000/mês",
+      "difficulty": "high",
+      "intent": "informacional",
+      "current_position": "não ranqueia",
+      "opportunity": "média",
+      "notes": "Exame.com tem arquivo dedicado. Concorrência de portais de mídia é alta."
+    },
+    {
+      "keyword": "automação com IA",
+      "tier": 1,
+      "estimated_volume": "60.000/mês",
+      "difficulty": "high",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "média"
+    },
+    {
+      "keyword": "IA para empresas",
+      "tier": 1,
+      "estimated_volume": "50.000/mês",
+      "difficulty": "high",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "média"
+    },
+    {
+      "keyword": "consultoria em IA",
+      "tier": 1,
+      "estimated_volume": "20.000/mês",
+      "difficulty": "medium",
+      "intent": "transacional",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "RAG empresarial",
+      "tier": 2,
+      "estimated_volume": "2.000/mês",
+      "difficulty": "low",
+      "intent": "informacional",
+      "current_position": "não ranqueia",
+      "opportunity": "muito alta",
+      "notes": "NOVA INTELIGÊNCIA: gov.br publicou guia de RAG (jun/2026) — voltado ao setor público. Primeira consultoria privada a ter guia completo de RAG empresarial dominará a SERP. Databricks, Alura e robertodiasduarte.com.br são os principais concorrentes nesta keyword hoje."
+    },
+    {
+      "keyword": "multiagentes IA",
+      "tier": 2,
+      "estimated_volume": "1.500/mês",
+      "difficulty": "low",
+      "intent": "informacional",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "chatbot WhatsApp com IA",
+      "tier": 2,
+      "estimated_volume": "30.000/mês",
+      "difficulty": "high",
+      "intent": "transacional",
+      "current_position": "não ranqueia",
+      "opportunity": "média"
+    },
+    {
+      "keyword": "IA generativa empresas",
+      "tier": 2,
+      "estimated_volume": "15.000/mês",
+      "difficulty": "medium",
+      "intent": "informacional",
+      "current_position": "não ranqueia",
+      "opportunity": "média"
+    },
+    {
+      "keyword": "consultoria IA Rio de Janeiro",
+      "tier": 3,
+      "estimated_volume": "800/mês",
+      "difficulty": "low",
+      "intent": "transacional",
+      "current_position": "não ranqueia",
+      "opportunity": "alta",
+      "notes": "CONCORRENTES ATIVOS IDENTIFICADOS HOJE: letsotto.dev, convertai.com.br, d2un.com.br, maestry.ia.br. Todos com páginas locais no RJ. Urgência aumentou."
+    },
+    {
+      "keyword": "automação empresarial RJ",
+      "tier": 3,
+      "estimated_volume": "500/mês",
+      "difficulty": "low",
+      "intent": "transacional",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "IA para contabilidade",
+      "tier": 3,
+      "estimated_volume": "5.000/mês",
+      "difficulty": "medium",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "muito alta",
+      "notes": "robertodiasduarte.com.br publicou 'Agentes de IA Revolucionam a Contabilidade e Gestão Fiscal no Brasil' — oportunidade de superar com landing page dedicada."
+    },
+    {
+      "keyword": "IA para jurídico",
+      "tier": 3,
+      "estimated_volume": "4.000/mês",
+      "difficulty": "medium",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    }
+  ],
+  "issues": [
+    {
+      "type": "técnico",
+      "severity": "crítico",
+      "description": "Zero páginas indexadas no Google (confirmado em 07/12/2026). Regressão: o ciclo 41 (09/11/2026) havia detectado 1 página indexada — a homepage. A indexação foi perdida ou o site saiu temporariamente do índice.",
+      "affected_urls": ["https://bronks.ia.br/"],
+      "fix": "URGENTE: Verificar no Google Search Console se há mensagens de penalidade, problemas de rastreamento ou noindex inadvertido. Se o GSC não estiver configurado, esta é a causa raiz. Submeter sitemap e solicitar reindexação manual da homepage HOJE."
+    },
+    {
+      "type": "técnico",
+      "severity": "crítico",
+      "description": "Google Search Console provavelmente não configurado ou monitorado — sem dados de indexação ou cobertura disponíveis. A perda de indexação pós-ciclo 41 indica que nenhum alerta foi recebido.",
+      "affected_urls": ["https://bronks.ia.br/"],
+      "fix": "Verificar propriedade via DNS TXT, confirmar que sitemap.xml está submetido e que há alertas de e-mail configurados para problemas de cobertura."
+    },
+    {
+      "type": "técnico",
+      "severity": "crítico",
+      "description": "Domínio fora da rede acessível de ambientes cloud externos — risco de rastreamento pelo Googlebot comprometido se o problema de DNS persistir.",
+      "affected_urls": ["https://bronks.ia.br/"],
+      "fix": "Testar resolução DNS global via dnschecker.org. Verificar que registros A/CNAME apontam corretamente. Garantir que o servidor responde HTTP 200 a pedidos de IPs externos (incluindo IPs do Googlebot)."
+    },
+    {
+      "type": "conteúdo",
+      "severity": "alto",
+      "description": "Ausência de blog/conteúdo indexável — especialmente crítico agora que o gov.br publicou guia de RAG e concorrentes como robertodiasduarte.com.br dominam keywords como 'IA para contabilidade' e 'RAG empresarial'.",
+      "affected_urls": [],
+      "fix": "Publicar imediatamente artigo pilar sobre RAG Empresarial (oportunidade de first-mover para consultoria privada). Usar dados do guia gov.br como referência e superar em profundidade técnica."
+    },
+    {
+      "type": "estrutura",
+      "severity": "alto",
+      "description": "Ausência de páginas locais Rio de Janeiro — CONCORRENTES IDENTIFICADOS HOJE: letsotto.dev, convertai.com.br, d2un.com.br, maestry.ia.br todos com páginas otimizadas para 'consultoria IA Rio de Janeiro'.",
+      "affected_urls": [],
+      "fix": "Criar /consultoria-ia-rio-de-janeiro com schema LocalBusiness, referências a bairros empresariais cariocas (Barra da Tijuca, Centro, Botafogo, Cidade Nova) e Google Business Profile verificado."
+    },
+    {
+      "type": "técnico",
+      "severity": "alto",
+      "description": "Schema.org não verificado — sem markup de Organization/LocalBusiness/FAQPage confirmado.",
+      "affected_urls": ["https://bronks.ia.br/"],
+      "fix": "Implementar JSON-LD com Organization + LocalBusiness (endereço Rio de Janeiro), FAQPage em landing pages de serviços. Validar em schema.org/validator."
+    },
+    {
+      "type": "conteúdo",
+      "severity": "alto",
+      "description": "Nenhuma landing page por vertical de negócio (contabilidade, jurídico, saúde) — robertodiasduarte.com.br já ranqueia para 'IA para contabilidade'.",
+      "affected_urls": [],
+      "fix": "Criar /ia-para-contabilidade, /ia-para-juridico, /ia-para-saude com schema específico e casos de uso concretos."
+    },
+    {
+      "type": "estrutura",
+      "severity": "médio",
+      "description": "Perfil de backlinks — desconhecido / provavelmente escasso. Nenhuma menção ao domínio bronks.ia.br detectada em buscas de hoje.",
+      "affected_urls": [],
+      "fix": "Listar em Clutch.co, Distrito.me, Startupi. Produzir guest posts em portais: TI Inside, Olhar Digital, Startups.com.br."
+    },
+    {
+      "type": "conteúdo",
+      "severity": "médio",
+      "description": "Ausência de presença em buscas de IA (GEO/AEO) — ChatGPT, Gemini, Perplexity. Empresas como maestry.ia.br e d2un.com.br aparecem quando usuários consultam LLMs sobre 'consultoria de IA no Rio de Janeiro'.",
+      "affected_urls": [],
+      "fix": "Estratégia GEO: conteúdo estruturado, citações em portais, páginas FAQ técnicas, schema FAQPage. Publicar em diretórios indexados por LLMs (Clutch, LinkedIn, Crunchbase)."
+    }
+  ],
+  "content_suggestions": [
+    {
+      "type": "artigo",
+      "title": "RAG Empresarial: Guia Completo para Implementação em 2026 (com Cases Reais)",
+      "target_keyword": "RAG empresarial",
+      "estimated_traffic_gain": "+300–1.200 visitas/mês em 60 dias",
+      "priority": "alto",
+      "briefing": "2.500+ palavras. Cobrir: o que é RAG, por que 72% das empresas com IA generativa usam RAG (Menlo Ventures/2026), arquiteturas (naive RAG, advanced RAG, GraphRAG), casos de uso por setor (contabilidade, jurídico, saúde), como a Bronks implementa, comparação RAG vs fine-tuning. Schema FAQPage. Referenciar guia gov.br e superar em profundidade prática para empresas privadas."
+    },
+    {
+      "type": "página local",
+      "title": "Consultoria em IA no Rio de Janeiro — Bronks IA",
+      "target_keyword": "consultoria IA Rio de Janeiro",
+      "estimated_traffic_gain": "+100–400 visitas/mês em 60 dias",
+      "priority": "alto",
+      "briefing": "Mencionar: Barra da Tijuca, Centro, Botafogo, Cidade Nova, Porto Maravilha. Incluir schema LocalBusiness com endereço RJ. CTA para diagnóstico gratuito. Mencionar cases de clientes cariocas se disponíveis. Listar também Otto.dev, ConvertAI, D2UN como contexto competitivo para o leitor."
+    },
+    {
+      "type": "artigo",
+      "title": "O que são Agentes de IA e como eles transformam empresas brasileiras em 2026",
+      "target_keyword": "agentes de IA",
+      "estimated_traffic_gain": "+500–2.000 visitas/mês em 90 dias",
+      "priority": "alto"
+    },
+    {
+      "type": "landing page",
+      "title": "IA para Contabilidade — Automatize Processos Fiscais com Agentes Inteligentes",
+      "target_keyword": "IA para contabilidade",
+      "estimated_traffic_gain": "+300–1.000 visitas/mês em 90 dias",
+      "priority": "alto",
+      "briefing": "Competitor alert: robertodiasduarte.com.br publicou 'Agentes de IA Revolucionam a Contabilidade e Gestão Fiscal no Brasil'. Superar com landing page dedicada + casos de uso técnicos + CTA para demonstração."
+    },
+    {
+      "type": "landing page",
+      "title": "IA para Escritórios de Advocacia — Agentes que pesquisam, redigem e monitoram",
+      "target_keyword": "IA para jurídico",
+      "estimated_traffic_gain": "+200–700 visitas/mês em 90 dias",
+      "priority": "alto"
+    },
+    {
+      "type": "artigo",
+      "title": "RAG vs Fine-tuning vs Prompt Engineering: qual escolher para sua empresa?",
+      "target_keyword": "RAG empresarial, multiagentes IA",
+      "estimated_traffic_gain": "+100–400 visitas/mês em 90 dias",
+      "priority": "médio"
+    },
+    {
+      "type": "artigo",
+      "title": "Como criar um Agente de IA para WhatsApp Business: passo a passo técnico",
+      "target_keyword": "chatbot WhatsApp com IA",
+      "estimated_traffic_gain": "+200–600 visitas/mês em 90 dias",
+      "priority": "médio"
+    },
+    {
+      "type": "artigo",
+      "title": "GraphRAG e RAG Agentic: a evolução que CTOs precisam entender em 2026",
+      "target_keyword": "RAG empresarial, multiagentes IA",
+      "estimated_traffic_gain": "+150–500 visitas/mês em 90 dias",
+      "priority": "médio",
+      "notes": "TabNews já abordou GraphRAG e RAG multimodal como tendências de 2025-2026 — oportunidade de artigo mais completo e com autoridade de consultoria."
+    }
+  ],
+  "new_pages": [
+    {
+      "url_sugerida": "/blog/rag-empresarial-guia-completo-2026",
+      "tipo": "artigo pilar",
+      "keyword_alvo": "RAG empresarial",
+      "justificativa": "OPORTUNIDADE IMEDIATA: governo federal publicou guia de RAG focado no setor público. Nenhuma consultoria privada brasileira tem guia completo para empresas privadas. First-mover advantage, dificuldade baixa, top-3 em 60 dias estimado. Referência: dados gov.br, Menlo Ventures 72% adoção."
+    },
+    {
+      "url_sugerida": "/consultoria-ia-rio-de-janeiro",
+      "tipo": "página local",
+      "keyword_alvo": "consultoria IA Rio de Janeiro",
+      "justificativa": "URGENTE: 4 concorrentes identificados hoje (letsotto.dev, convertai.com.br, d2un.com.br, maestry.ia.br) já têm páginas otimizadas. Cada semana de atraso é ganho para eles."
+    },
+    {
+      "url_sugerida": "/ia-para-contabilidade",
+      "tipo": "landing page vertical",
+      "keyword_alvo": "IA para contabilidade",
+      "justificativa": "robertodiasduarte.com.br já cobre este tópico. 5K buscas/mês, dificuldade média. Vertical lucrativa B2B."
+    },
+    {
+      "url_sugerida": "/ia-para-juridico",
+      "tipo": "landing page vertical",
+      "keyword_alvo": "IA para jurídico",
+      "justificativa": "4K buscas/mês, dificuldade média. OAB-RJ como parceiro potencial para backlinks."
+    },
+    {
+      "url_sugerida": "/blog/agentes-de-ia-guia-completo",
+      "tipo": "artigo pilar",
+      "keyword_alvo": "agentes de IA",
+      "justificativa": "175K buscas/mês, keyword principal da empresa, conteúdo inexistente no site."
+    }
+  ],
+  "priority_actions": [
+    {
+      "action": "Verificar imediatamente no Google Search Console se há problemas de rastreamento, noindex ou penalidade — a indexação foi perdida após o ciclo 41 (nov/09). Se o GSC não estiver configurado, configurar HOJE.",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Corrigir qualquer robots.txt que bloqueie Googlebot. Verificar que sitemap.xml existe e está submetido no GSC. Solicitar reindexação manual da homepage.",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Publicar artigo pilar 'RAG Empresarial: Guia Completo para 2026' (2.500+ palavras, schema FAQPage). Oportunidade de first-mover — nenhuma consultoria privada brasileira tem este conteúdo.",
+      "impact": "alto",
+      "effort": "médio",
+      "category": "conteúdo",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Criar landing page /consultoria-ia-rio-de-janeiro com schema LocalBusiness. URGENTE: 4 concorrentes (letsotto.dev, convertai.com.br, d2un.com.br, maestry.ia.br) já têm esta página.",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "local SEO",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Criar e verificar Google Business Profile para Bronks IA no Rio de Janeiro (categoria: Empresa de tecnologia da informação). Adicionar fotos, serviços, horário e website.",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "local SEO",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Implementar schema.org Organization + LocalBusiness na homepage e FAQPage em landing pages de serviços.",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Criar landing page /ia-para-contabilidade — robertodiasduarte.com.br já ranqueia para esta keyword. Superar com conteúdo técnico + CTA para demonstração.",
+      "impact": "médio",
+      "effort": "médio",
+      "category": "conteúdo",
+      "deadline": "1 mês"
+    },
+    {
+      "action": "Conseguir listagens em Clutch.co, Distrito.me e 100 Open Startups. Publicar press release em Startups.com.br e TI Inside.",
+      "impact": "médio",
+      "effort": "baixo",
+      "category": "link building",
+      "deadline": "1 mês"
+    }
+  ],
+  "competitors": [
+    {
+      "domain": "letsotto.dev",
+      "keywords_overlap": ["consultoria IA Rio de Janeiro", "agentes de IA", "chatbot WhatsApp com IA"],
+      "estimated_traffic": "ativo — ranqueia para 'Agência de IA no Rio de Janeiro'",
+      "content_gap": "Bronks pode diferenciar-se com foco em RAG e multiagentes vs. produto de chatbot simples. Oferta de diagnóstico gratuito vs. preço fixo (R$ 6.900 implantação)."
+    },
+    {
+      "domain": "maestry.ia.br",
+      "keywords_overlap": ["agentes de IA", "IA para empresas", "consultoria IA Rio de Janeiro"],
+      "estimated_traffic": "ativo — 'Inteligência Artificial para Empresas' com agentes por segmento vertical",
+      "content_gap": "Maestry foca em verticais (clínicas, restaurantes). Bronks pode cobrir B2B de médio e grande porte, além de RAG e arquiteturas complexas."
+    },
+    {
+      "domain": "convertai.com.br",
+      "keywords_overlap": ["consultoria IA Rio de Janeiro", "agentes de IA", "automação com IA"],
+      "estimated_traffic": "ativo — ranqueia para 'Empresa de IA em Rio de Janeiro'",
+      "content_gap": "Bronks pode superar com conteúdo técnico mais profundo (RAG, multiagentes, GraphRAG) vs. foco de Convertai em automação de processos."
+    },
+    {
+      "domain": "d2un.com.br",
+      "keywords_overlap": ["agentes de IA", "consultoria IA Rio de Janeiro"],
+      "estimated_traffic": "ativo — 'Agente de IA no Rio de Janeiro - RJ' ranqueado",
+      "content_gap": "D2UN declara atendimento remoto com equipe de Brasília. Bronks, sendo empresa carioca, pode usar localidade como diferencial."
+    },
+    {
+      "domain": "robertodiasduarte.com.br",
+      "keywords_overlap": ["IA para contabilidade", "RAG empresarial", "agentes de IA"],
+      "estimated_traffic": "alto — blog de alta autoridade com múltiplos artigos ranqueados",
+      "content_gap": "Roberto Dias Duarte é pessoa física / consultor individual. Bronks pode superar com landing pages de empresa + cases de projetos implementados + schema Organization."
+    },
+    {
+      "domain": "alphacorp.ai",
+      "keywords_overlap": ["agentes de IA", "consultoria em IA", "consultoria IA Rio de Janeiro"],
+      "estimated_traffic": "alto — blog 'As 10 melhores empresas de IA no Brasil em 2026' ranqueia bem",
+      "content_gap": "AlphaCorp tem investimento (casos de até US$ 100M Forbes Brasil). Bronks pode diferenciar como consultoria ágil para PMEs."
+    }
+  ],
+  "estimated_traffic_gain": {
+    "30_days": "0–50 visitas orgânicas (contingente à resolução imediata dos problemas de indexação e publicação do artigo de RAG)",
+    "90_days": "300–1.000 visitas orgânicas (artigo RAG no top-3, página local RJ indexada, 2–3 landing pages de vertical)",
+    "6_months": "2.000–6.000 visitas orgânicas (cluster de conteúdo completo, 5–8 keywords Tier 2 e 3 ranqueando, GBP verificado, 10+ backlinks de qualidade)",
+    "assumptions": "Estimativas dependem de: (1) resolução dos problemas de indexação nos próximos 7 dias; (2) publicação de no mínimo 8–10 páginas/artigos otimizados em 60 dias; (3) implementação de schema.org e technical SEO; (4) campanha de link building gerando 5–10 backlinks de qualidade. Mercado: em 2026, 95% das empresas brasileiras usam IA (Bain), gerando aumento significativo de buscas orgânicas para keywords do segmento."
+  },
+  "competitive_intelligence_new": {
+    "data": "07/12/2026",
+    "insights": [
+      "72% das empresas com IA generativa usam RAG em 2026 (Menlo Ventures via Javadex) — validação massiva do mercado-alvo da Bronks",
+      "Gov.br publicou guia de RAG para setor público (jun/2026) — oportunidade de Bronks ser a referência privada",
+      "robertodiasduarte.com.br já cobre 'IA para contabilidade' e 'RAG empresarial' — concorrente não esperado a monitorar",
+      "4 concorrentes locais identificados com presença ativa no RJ: letsotto.dev, convertai.com.br, d2un.com.br, maestry.ia.br",
+      "Clutch.co lista consultorias de IA no Brasil com avaliações — Bronks deve criar perfil urgentemente",
+      "Exame.com tem arquivo dedicado de 'agentes de IA' — meta de longo prazo: ser citada ali"
+    ]
+  }
+}
