@@ -698,4 +698,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
+  <!-- Adicionado em 2026-12-09 — Ciclo #62 -->
+  <url>
+    <loc>https://bronks.ia.br/blog/ia-para-financas-e-contabilidade/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
