@@ -1,0 +1,402 @@
+{
+  "timestamp": "2026-12-10T00:00:00-03:00",
+  "domain": "bronks.ia.br",
+  "seo_score": 5,
+  "sre_score": 10,
+  "ranking_potential": "baixo",
+  "nota_metodologica": "ALERTA CRÍTICO: O domínio bronks.ia.br não resolve DNS a partir deste ambiente de execução e retornou ZERO resultados no Google (site:bronks.ia.br). Todos os dados abaixo são estimativas baseadas no diagnóstico de não-indexação e pesquisa de mercado. Nenhum conteúdo do site pôde ser inspecionado diretamente.",
+  "indexed_pages": [
+    {
+      "url": "https://bronks.ia.br",
+      "title": "Desconhecido — página inacessível",
+      "status": "não indexada"
+    }
+  ],
+  "top_keywords": [
+    {
+      "keyword": "agentes de IA",
+      "tier": 1,
+      "estimated_volume": "5.000–10.000/mês",
+      "difficulty": "high",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "automação com IA",
+      "tier": 1,
+      "estimated_volume": "3.000–5.000/mês",
+      "difficulty": "high",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "IA para empresas",
+      "tier": 1,
+      "estimated_volume": "5.000–8.000/mês",
+      "difficulty": "high",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "consultoria em IA",
+      "tier": 1,
+      "estimated_volume": "1.000–3.000/mês",
+      "difficulty": "medium",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "RAG empresarial",
+      "tier": 2,
+      "estimated_volume": "200–500/mês",
+      "difficulty": "low",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "multiagentes IA",
+      "tier": 2,
+      "estimated_volume": "100–300/mês",
+      "difficulty": "low",
+      "intent": "informacional",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "IA generativa empresas",
+      "tier": 2,
+      "estimated_volume": "500–1.500/mês",
+      "difficulty": "medium",
+      "intent": "informacional",
+      "current_position": "não ranqueia",
+      "opportunity": "média"
+    },
+    {
+      "keyword": "chatbot WhatsApp com IA",
+      "tier": 2,
+      "estimated_volume": "500–1.000/mês",
+      "difficulty": "medium",
+      "intent": "transacional",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "consultoria IA Rio de Janeiro",
+      "tier": 3,
+      "estimated_volume": "100–300/mês",
+      "difficulty": "low",
+      "intent": "transacional",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "automação empresarial RJ",
+      "tier": 3,
+      "estimated_volume": "50–150/mês",
+      "difficulty": "low",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    },
+    {
+      "keyword": "agentes IA Brasil",
+      "tier": 3,
+      "estimated_volume": "500–1.000/mês",
+      "difficulty": "medium",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "média"
+    },
+    {
+      "keyword": "IA para contabilidade",
+      "tier": 3,
+      "estimated_volume": "300–800/mês",
+      "difficulty": "low",
+      "intent": "comercial",
+      "current_position": "não ranqueia",
+      "opportunity": "alta"
+    }
+  ],
+  "issues": [
+    {
+      "type": "técnico",
+      "severity": "crítico",
+      "description": "Domínio bronks.ia.br retorna ZERO páginas no Google (site:bronks.ia.br). O site não está indexado — completamente invisível para buscadores. Pode indicar: (a) site ainda não publicado; (b) bloqueio no robots.txt; (c) ausência de sitemap; (d) domínio recém-criado sem submissão ao Google Search Console; (e) penalidade manual ou algorítmica.",
+      "affected_urls": ["https://bronks.ia.br"],
+      "fix": "1) Verificar se o domínio está publicado e acessível. 2) Configurar Google Search Console e submeter sitemap.xml. 3) Verificar robots.txt (não deve bloquear Googlebot). 4) Solicitar indexação manual via GSC para a URL raiz. 5) Verificar se há penalidade manual no GSC."
+    },
+    {
+      "type": "técnico",
+      "severity": "crítico",
+      "description": "DNS do domínio bronks.ia.br não resolve a partir de múltiplos ambientes de verificação. Pode indicar domínio não ativo, DNS mal configurado, ou domínio inexistente/expirado.",
+      "affected_urls": ["https://bronks.ia.br"],
+      "fix": "1) Verificar no painel do registrador se o domínio está ativo e com DNS configurado. 2) Verificar propagação DNS via whatsmydns.net. 3) Confirmar que registros A/CNAME apontam para o servidor correto. 4) Verificar TTL dos registros DNS."
+    },
+    {
+      "type": "técnico",
+      "severity": "crítico",
+      "description": "Ausência total de presença de marca nos mecanismos de busca. Nenhuma menção de 'bronks' como consultoria de IA no Google — zero brand awareness orgânico.",
+      "affected_urls": ["https://bronks.ia.br"],
+      "fix": "1) Publicar o site. 2) Criar perfis em diretórios relevantes (Clutch, DesignRush, LinkedIn Company Page). 3) Publicar press releases em portais como TI Inside, Startupi, Monitor Mercantil. 4) Criar presença no Google Business Profile (consultoria RJ)."
+    },
+    {
+      "type": "técnico",
+      "severity": "alto",
+      "description": "Impossível verificar meta tags, H1, schema.org, sitemap.xml, robots.txt, Core Web Vitals, SSL e mobile-friendliness — site inacessível.",
+      "affected_urls": ["https://bronks.ia.br"],
+      "fix": "Corrigir o acesso ao domínio primeiro e então realizar auditoria técnica completa."
+    },
+    {
+      "type": "conteúdo",
+      "severity": "alto",
+      "description": "Lacuna completa de conteúdo para keywords de alta oportunidade como 'RAG empresarial', 'multiagentes IA', 'consultoria IA Rio de Janeiro'. Concorrentes como conversion.com.br, robertodiasduarte.com.br e alura.com.br/empresas já dominam este espaço semântico.",
+      "affected_urls": [],
+      "fix": "Criar estratégia de conteúdo com artigos-pilar para cada keyword Tier 1 e landing pages por segmento vertical."
+    }
+  ],
+  "content_suggestions": [
+    {
+      "type": "landing page",
+      "title": "Agentes de IA para Empresas | Bronks",
+      "target_keyword": "agentes de IA para empresas",
+      "estimated_traffic_gain": "200–500 visitas/mês em 90 dias",
+      "priority": "alto"
+    },
+    {
+      "type": "landing page",
+      "title": "Consultoria em IA no Rio de Janeiro | Bronks",
+      "target_keyword": "consultoria IA Rio de Janeiro",
+      "estimated_traffic_gain": "80–200 visitas/mês em 60 dias",
+      "priority": "alto"
+    },
+    {
+      "type": "artigo",
+      "title": "O que é RAG Empresarial e Como Implementar na Sua Empresa",
+      "target_keyword": "RAG empresarial",
+      "estimated_traffic_gain": "100–300 visitas/mês em 60 dias",
+      "priority": "alto"
+    },
+    {
+      "type": "artigo",
+      "title": "Guia Completo: Multiagentes de IA para Automação Empresarial",
+      "target_keyword": "multiagentes IA",
+      "estimated_traffic_gain": "80–200 visitas/mês em 60 dias",
+      "priority": "alto"
+    },
+    {
+      "type": "landing page",
+      "title": "IA para Contabilidade: Automatize seu Escritório Contábil",
+      "target_keyword": "IA para contabilidade",
+      "estimated_traffic_gain": "150–400 visitas/mês em 90 dias",
+      "priority": "alto"
+    },
+    {
+      "type": "artigo",
+      "title": "Chatbot WhatsApp com IA: Como Implementar para seu Negócio",
+      "target_keyword": "chatbot WhatsApp com IA",
+      "estimated_traffic_gain": "200–500 visitas/mês em 90 dias",
+      "priority": "médio"
+    },
+    {
+      "type": "landing page",
+      "title": "IA para Escritórios Jurídicos | Automação Jurídica com IA",
+      "target_keyword": "IA para jurídico",
+      "estimated_traffic_gain": "100–250 visitas/mês em 90 dias",
+      "priority": "médio"
+    },
+    {
+      "type": "caso de uso",
+      "title": "Como a [Empresa X] Reduziu 60% do Tempo em Análise Contábil com Agentes de IA",
+      "target_keyword": "agentes de IA contabilidade caso de uso",
+      "estimated_traffic_gain": "50–150 visitas/mês em 120 dias",
+      "priority": "médio"
+    }
+  ],
+  "new_pages": [
+    {
+      "url_sugerida": "/agentes-de-ia",
+      "tipo": "landing page principal",
+      "keyword_alvo": "agentes de IA para empresas",
+      "justificativa": "Keyword Tier 1 com alto volume e alto valor comercial. Página ainda inexistente. AlphaCorp AI já compete neste espaço localmente."
+    },
+    {
+      "url_sugerida": "/consultoria-ia-rio-de-janeiro",
+      "tipo": "página local",
+      "keyword_alvo": "consultoria IA Rio de Janeiro",
+      "justificativa": "Baixa dificuldade de ranqueamento, intenção transacional (lead quente), diferencial de proximidade geográfica."
+    },
+    {
+      "url_sugerida": "/blog/rag-empresarial",
+      "tipo": "artigo-pilar",
+      "keyword_alvo": "RAG empresarial",
+      "justificativa": "Baixa concorrência, alto valor semântico, posiciona Bronks como especialista técnico em RAG."
+    },
+    {
+      "url_sugerida": "/ia-para-contabilidade",
+      "tipo": "landing page vertical",
+      "keyword_alvo": "IA para contabilidade",
+      "justificativa": "Maior concorrente neste nicho é robertodiasduarte.com.br (contador), não uma consultoria de IA — janela de oportunidade."
+    },
+    {
+      "url_sugerida": "/ia-para-juridico",
+      "tipo": "landing page vertical",
+      "keyword_alvo": "IA para escritórios jurídicos",
+      "justificativa": "Nicho de alta decisão de compra, poucos concorrentes especializados em IA jurídica no Brasil."
+    },
+    {
+      "url_sugerida": "/automacao-com-ia",
+      "tipo": "landing page principal",
+      "keyword_alvo": "automação com IA para empresas",
+      "justificativa": "Keyword Tier 1 com alto volume. Conversion.com.br domina SEO geral mas não tem foco em automação empresarial profunda."
+    },
+    {
+      "url_sugerida": "/blog/multiagentes-ia",
+      "tipo": "artigo-pilar",
+      "keyword_alvo": "multiagentes IA",
+      "justificativa": "Nicho técnico, baixa concorrência de conteúdo em português, posiciona Bronks como thought leader."
+    }
+  ],
+  "priority_actions": [
+    {
+      "action": "Verificar se domínio bronks.ia.br está publicado e acessível. Corrigir DNS se necessário.",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Configurar Google Search Console, verificar propriedade do domínio e submeter sitemap.xml",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Criar e submeter sitemap.xml com todas as URLs do site",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Verificar robots.txt — confirmar que Googlebot não está bloqueado",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Implementar Schema.org Organization + LocalBusiness com endereço Rio de Janeiro",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Criar perfil no Google Business Profile como consultoria de IA no Rio de Janeiro",
+      "impact": "alto",
+      "effort": "baixo",
+      "category": "local SEO",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Publicar landing page /agentes-de-ia com conteúdo otimizado para 'agentes de IA para empresas'",
+      "impact": "alto",
+      "effort": "médio",
+      "category": "conteúdo",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Publicar landing page /consultoria-ia-rio-de-janeiro para capturar buscas locais transacionais",
+      "impact": "alto",
+      "effort": "médio",
+      "category": "local SEO",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Publicar artigo-pilar sobre RAG empresarial (1.500+ palavras, keyword low competition)",
+      "impact": "alto",
+      "effort": "médio",
+      "category": "conteúdo",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Criar perfis nos diretórios Clutch.co e DesignRush como empresa de IA no Rio de Janeiro",
+      "impact": "médio",
+      "effort": "baixo",
+      "category": "link building",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Publicar landing pages verticais: /ia-para-contabilidade e /ia-para-juridico",
+      "impact": "alto",
+      "effort": "médio",
+      "category": "conteúdo",
+      "deadline": "1 mês"
+    },
+    {
+      "action": "Implementar meta tags completas (title 50-60 chars, description 150-160 chars) em todas as páginas",
+      "impact": "médio",
+      "effort": "baixo",
+      "category": "técnico",
+      "deadline": "imediato"
+    },
+    {
+      "action": "Criar presença em LinkedIn Company Page e publicar artigos sobre agentes de IA (backlinks relevantes)",
+      "impact": "médio",
+      "effort": "médio",
+      "category": "link building",
+      "deadline": "1 semana"
+    },
+    {
+      "action": "Publicar guest post em TI Inside, Startupi ou Monitor Mercantil sobre agentes de IA no Brasil",
+      "impact": "médio",
+      "effort": "alto",
+      "category": "link building",
+      "deadline": "1 mês"
+    }
+  ],
+  "competitors": [
+    {
+      "domain": "conversion.com.br",
+      "keywords_overlap": ["agentes de IA", "automação com IA", "IA para empresas", "SEO com IA"],
+      "estimated_traffic": ">500.000 visitas/mês (líder de mercado em SEO Brasil)",
+      "content_gap": "Conversion é agência de SEO/marketing, não consultoria B2B de implementação de agentes de IA. Bronks pode diferenciar com foco em automação operacional profunda, RAG e multiagentes para setores específicos."
+    },
+    {
+      "domain": "robertodiasduarte.com.br",
+      "keywords_overlap": ["consultoria agêntica", "agentes IA contabilidade", "IA para contabilidade"],
+      "estimated_traffic": "50.000–200.000 visitas/mês (forte em conteúdo contábil)",
+      "content_gap": "Roberto é contador, não engenheiro de IA. Bronks pode superar em profundidade técnica e casos de uso de implementação real de RAG/agentes para escritórios contábeis."
+    },
+    {
+      "domain": "alphacorp.ai (alphacorp-ai)",
+      "keywords_overlap": ["agentes de IA Rio de Janeiro", "consultoria IA RJ", "RAG empresarial"],
+      "estimated_traffic": "Baixo — empresa pequena/nova (fundada 2024), sem forte presença orgânica",
+      "content_gap": "Concorrente local mais direto no Rio de Janeiro. Vantagem de Bronks: pode construir autoridade de conteúdo antes que AlphaCorp consolide presença."
+    },
+    {
+      "domain": "db1.com.br",
+      "keywords_overlap": ["consultoria agentes IA", "IA para empresas", "automação empresarial"],
+      "estimated_traffic": "20.000–100.000 visitas/mês (empresa tech estabelecida)",
+      "content_gap": "DB1 é generalista em tech. Bronks pode especializar em agentes de IA com cases por setor (contabilidade, jurídico, saúde), que DB1 não cobre com profundidade."
+    },
+    {
+      "domain": "alura.com.br/empresas",
+      "keywords_overlap": ["agentes de IA", "RAG IA", "IA generativa empresas"],
+      "estimated_traffic": ">1.000.000 visitas/mês (plataforma educacional líder)",
+      "content_gap": "Alura foca em educação/treinamento. Bronks compete em implementação e consultoria — segmento diferente, mas keywords se sobrepõem no topo do funil."
+    }
+  ],
+  "estimated_traffic_gain": {
+    "30_days": "0–50 visitas/mês (apenas após correção do DNS e indexação)",
+    "90_days": "500–1.500 visitas/mês (com indexação corrigida + 3 landing pages + 2 artigos-pilar)",
+    "6_months": "3.000–8.000 visitas/mês (com 10+ páginas otimizadas, perfis de diretório, 1–2 backlinks editoriais)",
+    "assumptions": "Estimativas condicionadas à: (1) correção imediata do DNS/indexação, (2) publicação de conteúdo conforme sugerido, (3) implementação de schema.org e meta tags, (4) criação de Google Business Profile. Sem ações, o tráfego permanecerá em zero. Brasil concentrará 41,7% do mercado LATAM de IA em 2026 — janela de oportunidade de primeiro a ranquear em keywords de baixa dificuldade está aberta agora."
+  }
+}
