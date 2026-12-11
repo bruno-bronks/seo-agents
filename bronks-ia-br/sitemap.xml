@@ -705,4 +705,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Adicionado em 2026-12-11 — Ciclo #64 -->
+  <url>
+    <loc>https://bronks.ia.br/ia-para-energia/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
