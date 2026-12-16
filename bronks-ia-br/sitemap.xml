@@ -738,4 +738,17 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Adicionado em 2026-12-16 — Ciclo #67 -->
+  <url>
+    <loc>https://bronks.ia.br/ia-para-mineracao/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bronks.ia.br/ia-para-educacao-superior/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
