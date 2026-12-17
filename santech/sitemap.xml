@@ -963,4 +963,23 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
+  <!-- Adicionado em 2026-12-17 — Ciclo #68 -->
+  <url>
+    <loc>https://santechseguranca.com.br/alarme-jacarepagua/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://santechseguranca.com.br/cameras-residenciais/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://santechseguranca.com.br/blog/controle-acesso-biometrico-rj/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
 </urlset>
